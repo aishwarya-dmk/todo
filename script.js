@@ -23,5 +23,5 @@ button.addEventListener("click",function()
 })
 function()
 {
-    alert("this is another function");
+    alert("New task is deleted");
 }
