@@ -20,8 +20,5 @@ button.addEventListener("click",function()
     newtask.remove();
     b.remove();
 })
+markcomplete(newtask);
 })
-function()
-{
-    alert("New task is deleted");
-}
