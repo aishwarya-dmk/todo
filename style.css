@@ -39,3 +39,7 @@ button
     border:none;
     border-radius: 8px; 
 }
+.completed
+{
+    text-decoration:line-through;
+}
