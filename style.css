@@ -1,0 +1,41 @@
+body
+{
+    background-color: lightpink;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.container
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow:4px 4px 2px maroon;
+    width:350px;
+    padding:25px;
+    margin:auto;
+    flex-direction:column;
+    gap:10px;
+}
+h1
+{
+    color:deeppink;
+}
+#taskInput
+{
+    min-width:90%;
+    padding:10px;
+    border:2px solid pink;
+    border-radius: 8px;
+}
+button
+{
+    background-color: deeppink;
+    color: white;
+    padding:10px;
+    border:none;
+    border-radius: 8px; 
+}
