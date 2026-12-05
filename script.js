@@ -21,3 +21,7 @@ button.addEventListener("click",function()
     b.remove();
 })
 })
+function()
+{
+    alert("this is another function");
+}
